@@ -1,0 +1,59 @@
+/* Añadir al final del archivo style.css - Estilos para la sección de destacado */
+
+.feature-highlight {
+    background: linear-gradient(135deg, #4361ee 0%, #3a56d4 100%);
+    color: white;
+    border-radius: var(--border-radius);
+    padding: 25px;
+    margin: 30px 0;
+    box-shadow: 0 5px 15px rgba(67, 97, 238, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-highlight:before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: 0;
+}
+
+.feature-content {
+    position: relative;
+    z-index: 1;
+}
+
+.feature-highlight h2 {
+    color: white;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.feature-highlight h2::after {
+    display: none;
+}
+
+.feature-highlight p {
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.feature-btn {
+    background-color: white;
+    color: var(--primary-color) !important;
+    margin-top: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-btn:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    transform: translateY(-2px);
+}
